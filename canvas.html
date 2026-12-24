@@ -3,175 +3,152 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Libby's Banana Corner</title>
+  <title>Happy Birthday Alyssa</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Gaegu:wght@400;700&family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
   <style>
-    body {
-      background-color: #fdfbf7;
-      background-image: radial-gradient(#e5dec9 1.5px, transparent 1.5px);
+    .bg-dot-grid {
+      background-color: #fffdf8;
+      background-image: radial-gradient(#dfdcd3 1.5px, transparent 1.5px);
       background-size: 24px 24px;
-      font-family: 'Gloria Hallelujah', 'Caveat', cursive, sans-serif;
     }
-    .washi-tape {
-      background-color: #fef08a;
-      opacity: 0.9;
-      clip-path: polygon(
-        0% 4px, 4px 0px, 8px 4px, 12px 0px, calc(100% - 12px) 0px, calc(100% - 8px) 4px, calc(100% - 4px) 0px, 100% 4px,
-        100% calc(100% - 4px), calc(100% - 4px) 100%, calc(100% - 8px) calc(100% - 4px), calc(100% - 12px) 100%, 12px 100%, 8px calc(100% - 4px), 4px 100%, 0% calc(100% - 4px)
-      );
-      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    .font-banner {
+      font-family: 'Plus Jakarta Sans', sans-serif;
     }
-    .polaroid-shadow {
-      box-shadow: 0 10px 25px -5px rgba(180, 140, 60, 0.2), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    .font-note {
+      font-family: 'Caveat', cursive;
+    }
+    .polaroid {
+      background: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05);
+      border: 1px solid rgba(0, 0, 0, 0.04);
     }
   </style>
 </head>
-<body class="m-0 p-0 w-full min-h-screen flex flex-col items-center select-none overflow-x-hidden text-[#5c3a21]">
+<body class="m-0 p-0 w-full min-h-screen bg-dot-grid relative overflow-x-hidden selection:bg-pink-100">
 
-  <main class="w-full max-w-[430px] min-h-screen px-4 py-8 flex flex-col items-center relative">
-    
-    <!-- Top Daisy Washi Tape -->
-    <div class="w-48 h-8 washi-tape flex items-center justify-around px-4 mb-6 shadow-sm border-t border-b border-amber-200/60">
-      <span class="text-xs">🌼</span>
-      <span class="text-xs">🌼</span>
-      <span class="text-xs">🌼</span>
-      <span class="text-xs">🌼</span>
-    </div>
+  <!-- Main Canvas Container: matches mobile layout width ~375-430px -->
+  <main class="w-full max-w-[430px] mx-auto min-h-screen relative px-3 py-4 flex flex-col">
 
-    <!-- Header Banner -->
-    <div class="relative w-full flex items-center justify-center my-2">
-      <!-- Underline highlighter bar -->
-      <div class="absolute w-[92%] h-7 bg-[#fef08a]/70 rounded-full -z-0"></div>
-      <!-- Pill Container -->
-      <div class="relative z-10 px-6 py-2 rounded-full border border-amber-300 bg-[#fffbeb]/90 shadow-sm flex items-center justify-center">
-        <h1 class="text-xl md:text-2xl font-bold tracking-wide text-[#422006] flex items-center gap-1.5 whitespace-nowrap">
-          <span>🍌</span>
-          <span>LIBBY'S BANANA CORNER</span>
-          <span>🍌</span>
+    <!-- Top Banner: Happy Birthday Alyssa -->
+    <header class="w-full">
+      <div class="w-full bg-[#fdf2c7] border-2 border-[#f5dc88] rounded-xl py-2.5 px-4 text-center shadow-sm">
+        <h1 class="text-[#f505a7] font-banner font-extrabold text-[27px] tracking-wide leading-tight">
+          Happy Birthday Alyssa
         </h1>
       </div>
-    </div>
+    </header>
 
-    <!-- Subtitle Pill -->
-    <div class="w-full flex justify-center mt-3 mb-6">
-      <div class="px-5 py-1.5 rounded-full border border-amber-300/80 bg-[#fffbeb]/95 shadow-sm">
-        <p class="text-sm md:text-base font-semibold text-[#451a03]">
-          You are absolutely BANANAS (the good kind) 💛
-        </p>
-      </div>
-    </div>
+    <!-- Canvas Layout Area -->
+    <div class="relative w-full h-[760px] mt-4">
 
-    <!-- Center Interactive Area: Polaroid & Whimsical Doodles -->
-    <div class="relative w-full max-w-[320px] aspect-[4/5] flex items-center justify-center my-2">
-      
-      <!-- Hand-drawn Banana Doodle curving behind Polaroid -->
-      <svg class="absolute -inset-4 w-[125%] h-[125%] pointer-events-none -z-0" viewBox="0 0 360 400" fill="none">
-        <!-- Banana Stem & Curve -->
-        <path d="M 55 135 C 50 170, 70 230, 150 250 C 220 265, 270 205, 280 180" 
-              stroke="#eab308" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
-        <path d="M 52 140 C 48 135, 58 130, 68 136" 
-              stroke="#713f12" stroke-width="6" stroke-linecap="round" />
-        <!-- Little green dot near top stem -->
-        <circle cx="48" cy="128" r="4" fill="#65a30d" />
-      </svg>
-
-      <!-- Yellow Sparkle (Left) -->
-      <div class="absolute -left-2 top-10 pointer-events-none z-20">
-        <svg class="w-11 h-11 text-amber-400 fill-amber-300 drop-shadow" viewBox="0 0 24 24">
-          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" stroke="#ca8a04" stroke-width="1.5"/>
-        </svg>
-      </div>
-
-      <!-- Pink Mini Sparkle (Left inner) -->
-      <div class="absolute left-6 top-20 pointer-events-none z-20">
-        <svg class="w-6 h-6 text-pink-400 fill-pink-200" viewBox="0 0 24 24">
-          <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z" stroke="#db2777" stroke-width="1.8"/>
-        </svg>
-      </div>
-
-      <!-- Cute Star Sticker (Right) -->
-      <div class="absolute -right-3 top-16 pointer-events-none z-20 rotate-12">
-        <div class="relative w-14 h-14 flex items-center justify-center">
-          <svg class="w-14 h-14 text-amber-300 fill-amber-200 drop-shadow-md" viewBox="0 0 24 24">
-            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
-                  stroke="#d97706" stroke-width="1.5" stroke-linejoin="round"/>
-          </svg>
-          <!-- Kawaii cute face on star -->
-          <div class="absolute inset-0 flex flex-col items-center justify-center pt-1">
-            <div class="flex gap-2">
-              <span class="w-1 h-1 rounded-full bg-[#78350f]"></span>
-              <span class="w-1 h-1 rounded-full bg-[#78350f]"></span>
-            </div>
-            <span class="w-1.5 h-1 border-b-2 border-[#78350f] rounded-full mt-0.5"></span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Polaroid Photo Frame (STATIONARY) -->
-      <div class="relative z-10 bg-white p-3.5 pb-8 rounded-sm polaroid-shadow border border-amber-100 flex flex-col items-center">
-        <div class="w-52 h-52 overflow-hidden bg-neutral-900 flex items-center justify-center rounded-[1px]">
+      <!-- Photo 1: Large portrait top-left -->
+      <!-- URL: https://islacowper.co.uk/img/photo_1798130279766_18ub2q.jpg -->
+      <div class="absolute top-1 left-1 w-[240px] polaroid p-2.5 pb-6 rounded-sm z-10">
+        <div class="w-full aspect-[4/5] overflow-hidden bg-gray-100">
           <img 
-            src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" 
-            alt="Banana Minions" 
-            class="w-full h-full object-cover pointer-events-none"
-          />
+            src="https://islacowper.co.uk/img/photo_1798130279766_18ub2q.jpg" 
+            alt="Portrait" 
+            class="w-full h-full object-cover block"
+          >
         </div>
       </div>
 
-    </div>
-
-    <!-- Status Pill with Heart Balloon/Sticker -->
-    <div class="relative w-full flex flex-col items-center mt-4">
-      
-      <!-- Highlighter stripe behind status -->
-      <div class="absolute top-10 w-[95%] h-5 bg-[#fef08a]/60 rounded-full -z-0"></div>
-
-      <!-- Potassium Queen Pill -->
-      <div class="relative z-10 px-6 py-2 rounded-full border border-amber-300 bg-[#fffbeb] shadow-sm flex items-center gap-1">
-        <span class="text-amber-500">✨</span>
-        <span class="text-base font-bold text-[#451a03]">Potassium Queen Status: 100%</span>
+      <!-- Photo 2: Cat sticking tongue out top-right -->
+      <!-- URL: https://islacowper.co.uk/img/photo_1798130434678_s27ftr.png -->
+      <div class="absolute top-6 right-2 w-[100px] polaroid p-1.5 pb-4 rounded-sm z-10">
+        <div class="w-full aspect-square overflow-hidden bg-gray-100">
+          <img 
+            src="https://islacowper.co.uk/img/photo_1798130434678_s27ftr.png" 
+            alt="Funny cat" 
+            class="w-full h-full object-cover block"
+          >
+        </div>
       </div>
 
-      <!-- Puffy Pink Heart with Doodled String -->
-      <div class="absolute right-9 top-0 pointer-events-none z-20 flex flex-col items-center">
-        <!-- Pink Puffy Heart SVG -->
-        <div class="w-12 h-12 relative flex items-center justify-center drop-shadow-md">
-          <svg class="w-12 h-12 fill-[#f472b6]" viewBox="0 0 24 24">
-            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
-                  stroke="#be185d" stroke-width="1.2"/>
-          </svg>
-          <!-- Gloss highlight -->
-          <div class="absolute top-2 right-2.5 w-3 h-2 bg-white/50 rounded-full rotate-45"></div>
+      <!-- Photo 4: Girl in beanie middle-right -->
+      <!-- URL: https://islacowper.co.uk/img/photo_1798130541695_7i1en7.jpg -->
+      <div class="absolute top-[182px] right-2 w-[142px] polaroid p-2 pb-5 rounded-sm z-10">
+        <div class="w-full aspect-[4/5] overflow-hidden bg-gray-100">
+          <img 
+            src="https://islacowper.co.uk/img/photo_1798130541695_7i1en7.jpg" 
+            alt="Car selfie" 
+            class="w-full h-full object-cover block"
+          >
         </div>
-        <!-- Curving string doodle -->
-        <svg class="w-10 h-14 -mt-1" viewBox="0 0 40 60" fill="none">
-          <path d="M 20 0 C 22 15, 36 25, 34 38 C 32 48, 22 52, 24 60" 
-                stroke="#ca8a04" stroke-width="4.5" stroke-linecap="round"/>
+      </div>
+
+      <!-- Photo 3: Drooling orange emoji GIF middle-left -->
+      <!-- URL: https://media.giphy.com/media/H4oTuyvcL5Jy9DHPvr/giphy.gif -->
+      <div class="absolute top-[300px] left-8 w-[144px] polaroid p-2 pb-3.5 rounded-sm z-10">
+        <div class="w-full aspect-square overflow-hidden bg-white flex items-center justify-center">
+          <img 
+            src="https://media.giphy.com/media/H4oTuyvcL5Jy9DHPvr/giphy.gif" 
+            alt="Drooling reaction gif" 
+            class="w-full h-full object-contain block"
+          >
+        </div>
+      </div>
+
+      <!-- Photo 6: Person kneeling in street bottom-left -->
+      <!-- URL: https://islacowper.co.uk/img/photo_1798130602182_qt8rpm.jpg -->
+      <div class="absolute top-[448px] -left-1 w-[190px] polaroid p-2 pb-6 rounded-sm z-20">
+        <div class="w-full aspect-[4/5] overflow-hidden bg-gray-100">
+          <img 
+            src="https://islacowper.co.uk/img/photo_1798130602182_qt8rpm.jpg" 
+            alt="Street scene" 
+            class="w-full h-full object-cover block"
+          >
+        </div>
+      </div>
+
+      <!-- Decorative Sticker: Kawaii Kitty sticker SVG positioned between photos -->
+      <div class="absolute top-[448px] left-[185px] w-[60px] h-[60px] z-30 select-none">
+        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-sm filter">
+          <!-- White cute cat head with tilted silhouette & rounded outline -->
+          <path d="M 22 75 C 10 55 10 40 20 28 C 22 25 24 23 27 24 C 33 26 40 34 46 38 C 58 35 72 37 80 43 C 86 36 93 30 96 34 C 99 37 95 52 90 62 C 94 77 82 89 65 91 C 45 93 28 88 22 75 Z" 
+                fill="#ffffff" 
+                stroke="#3e3d54" 
+                stroke-width="5" 
+                stroke-linejoin="round" 
+                stroke-linecap="round" />
+          <!-- Inner ears (pink) -->
+          <polygon points="26,30 33,36 28,40" fill="#fbb6ce" opacity="0.8" />
+          <!-- Eyes -->
+          <circle cx="49" cy="67" r="4.5" fill="#3e3d54" />
+          <circle cx="73" cy="66" r="4.5" fill="#3e3d54" />
+          <!-- Nose / Mouth -->
+          <path d="M 59 72 Q 61 74 63 72" stroke="#3e3d54" stroke-width="3" stroke-linecap="round" fill="none" />
+          <!-- Cheeks -->
+          <ellipse cx="43" cy="74" rx="4" ry="2.5" fill="#f87171" opacity="0.75" />
+          <ellipse cx="79" cy="73" rx="4" ry="2.5" fill="#f87171" opacity="0.75" />
         </svg>
       </div>
 
-    </div>
-
-    <!-- Banana Fact Pill -->
-    <div class="w-full flex justify-center mt-5 mb-14 z-10">
-      <div class="px-5 py-2 rounded-full border border-amber-300 bg-[#fffbeb] shadow-sm flex items-center gap-1.5 text-center">
-        <p class="text-xs sm:text-sm font-semibold text-[#451a03] leading-snug">
-          Banana fact #1: Libby is 10/10 sweet & ape-pealing 🐒✨
-        </p>
+      <!-- Photo 5: Product gallery screenshot bottom-right -->
+      <!-- URL: https://media.giphy.com/media/6Xbg7BcM7po7YwgR7z/giphy.gif -->
+      <div class="absolute top-[395px] right-2 w-[140px] polaroid p-1.5 pb-5 rounded-sm z-10">
+        <div class="w-full aspect-[4/5] overflow-hidden bg-white">
+          <img 
+            src="https://media.giphy.com/media/6Xbg7BcM7po7YwgR7z/giphy.gif" 
+            alt="Product gallery screenshot" 
+            class="w-full h-full object-cover block"
+          >
+        </div>
       </div>
-    </div>
 
-    <!-- Bottom Daisy Washi Tape -->
-    <div class="w-48 h-8 washi-tape flex items-center justify-around px-4 mt-auto mb-4 shadow-sm border-t border-b border-amber-200/60">
-      <span class="text-xs">🌼</span>
-      <span class="text-xs">🌼</span>
-      <span class="text-xs">🌼</span>
-      <span class="text-xs">🌼</span>
-    </div>
+      <!-- Bottom Note: Us if we was Bob and bibs -->
+      <aside class="absolute top-[568px] right-0 left-[195px] z-20">
+        <div class="bg-[#fdf2c7] border-2 border-[#f5dc88] rounded-2xl py-1 px-3 text-center shadow-sm">
+          <p class="font-note text-[#1c1917] font-bold text-[19px] leading-snug whitespace-nowrap">
+            Us if we was Bob and bibs
+          </p>
+        </div>
+      </aside>
 
+    </div>
   </main>
 
 
